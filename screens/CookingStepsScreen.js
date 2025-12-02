@@ -81,7 +81,7 @@ export default function CookingStepsScreen({ route, navigation }) {
               <Ionicons
                 name={completedSteps.has(currentStep) ? "checkmark-circle" : "checkmark-circle-outline"}
                 size={32}
-                color={completedSteps.has(currentStep) ? colors.primary : colors.accent}
+                color={completedSteps.has(currentStep) ? colors.success : colors.textSecondary}
               />
             </TouchableOpacity>
           </View>
@@ -127,75 +127,77 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   content: {
-    padding: 16,
+    padding: 18,
     paddingBottom: 40,
   },
   progressContainer: {
-    marginBottom: 24,
+    marginBottom: 28,
   },
   progressText: {
-    fontSize: 16,
+    fontSize: 17,
     fontFamily: 'mt-bold',
-    color: colors.primary,
-    marginBottom: 8,
+    color: colors.text,
+    marginBottom: 12,
+    letterSpacing: 0.3,
   },
   progressBar: {
-    height: 8,
-    backgroundColor: colors.accent + '30',
-    borderRadius: 4,
+    height: 10,
+    backgroundColor: colors.border,
+    borderRadius: 5,
     overflow: 'hidden',
   },
   progressFill: {
     height: '100%',
     backgroundColor: colors.primary,
-    borderRadius: 4,
+    borderRadius: 5,
   },
   stepCard: {
-    minHeight: 200,
-    marginBottom: 24,
+    minHeight: 220,
+    marginBottom: 28,
   },
   stepHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 16,
+    marginBottom: 20,
   },
   stepNumber: {
-    fontSize: 48,
+    fontSize: 56,
     fontFamily: 'mt-bold',
-    color: colors.accent + '40',
+    color: colors.accent + '30',
   },
   checkbox: {
-    padding: 4,
+    padding: 6,
+    borderRadius: 20,
   },
   stepText: {
-    fontSize: 18,
+    fontSize: 19,
     fontFamily: 'mt-light',
-    color: colors.tertiary,
-    lineHeight: 28,
+    color: colors.text,
+    lineHeight: 30,
   },
   navigationButtons: {
     flexDirection: 'row',
-    marginBottom: 24,
+    marginBottom: 28,
   },
   navButton: {
-    minWidth: 120,
+    minWidth: 130,
   },
   completionCard: {
     alignItems: 'center',
-    paddingVertical: 32,
+    paddingVertical: 40,
   },
   completionText: {
-    fontSize: 24,
+    fontSize: 26,
     fontFamily: 'mt-bold',
-    color: colors.primary,
-    marginTop: 16,
+    color: colors.text,
+    marginTop: 20,
   },
   completionSubtext: {
-    fontSize: 16,
+    fontSize: 17,
     fontFamily: 'mt-light',
-    color: colors.tertiary,
-    marginTop: 8,
+    color: colors.textSecondary,
+    marginTop: 10,
   },
 });
 

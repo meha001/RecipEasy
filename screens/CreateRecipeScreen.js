@@ -116,7 +116,7 @@ export default function CreateRecipeScreen({ navigation }) {
               />
               {ingredients.length > 1 && (
                 <TouchableOpacity onPress={() => removeIngredient(index)}>
-                  <Ionicons name="close-circle" size={24} color={colors.tertiary} />
+                  <Ionicons name="close-circle" size={24} color={colors.textSecondary} />
                 </TouchableOpacity>
               )}
             </View>
@@ -145,7 +145,7 @@ export default function CreateRecipeScreen({ navigation }) {
               />
               {steps.length > 1 && (
                 <TouchableOpacity onPress={() => removeStep(index)} style={styles.removeButton}>
-                  <Ionicons name="close-circle" size={24} color={colors.tertiary} />
+                  <Ionicons name="close-circle" size={24} color={colors.textSecondary} />
                 </TouchableOpacity>
               )}
             </View>
@@ -172,7 +172,7 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   content: {
-    padding: 16,
+    padding: 18,
     paddingBottom: 40,
   },
   row: {
@@ -182,79 +182,91 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   section: {
-    marginTop: 16,
+    marginTop: 18,
   },
   sectionHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 16,
+    marginBottom: 18,
   },
   sectionTitle: {
-    fontSize: 20,
+    fontSize: 22,
     fontFamily: 'mt-bold',
-    color: colors.primary,
+    color: colors.text,
+    letterSpacing: 0.3,
   },
   addButton: {
-    padding: 4,
+    padding: 6,
+    borderRadius: 20,
+    backgroundColor: colors.background,
   },
   listItem: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginBottom: 12,
-    gap: 8,
+    marginBottom: 14,
+    gap: 10,
   },
   listInput: {
     flex: 1,
     borderWidth: 2,
-    borderColor: colors.accent + '40',
-    borderRadius: 8,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
+    borderColor: colors.border,
+    borderRadius: 12,
+    paddingHorizontal: 14,
+    paddingVertical: 12,
     fontSize: 16,
     fontFamily: 'mt-light',
-    color: colors.primary,
-    backgroundColor: colors.white,
+    color: colors.text,
+    backgroundColor: colors.surface,
   },
   stepItem: {
     flexDirection: 'row',
     alignItems: 'flex-start',
-    marginBottom: 16,
-    gap: 12,
+    marginBottom: 18,
+    gap: 14,
   },
   stepNumberContainer: {
-    width: 32,
-    height: 32,
-    borderRadius: 16,
+    width: 36,
+    height: 36,
+    borderRadius: 18,
     backgroundColor: colors.primary,
     alignItems: 'center',
     justifyContent: 'center',
-    marginTop: 4,
+    marginTop: 6,
+    shadowColor: colors.shadow,
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.2,
+    shadowRadius: 4,
+    elevation: 3,
   },
   stepNumber: {
-    fontSize: 16,
+    fontSize: 17,
     fontFamily: 'mt-bold',
     color: colors.white,
   },
   stepInput: {
     flex: 1,
     borderWidth: 2,
-    borderColor: colors.accent + '40',
-    borderRadius: 8,
-    paddingHorizontal: 12,
-    paddingVertical: 10,
+    borderColor: colors.border,
+    borderRadius: 12,
+    paddingHorizontal: 14,
+    paddingVertical: 12,
     fontSize: 16,
     fontFamily: 'mt-light',
-    color: colors.primary,
-    backgroundColor: colors.white,
-    minHeight: 60,
+    color: colors.text,
+    backgroundColor: colors.surface,
+    minHeight: 70,
     textAlignVertical: 'top',
   },
   removeButton: {
-    marginTop: 4,
+    marginTop: 6,
+    padding: 4,
   },
   saveButton: {
-    marginTop: 24,
+    marginTop: 28,
   },
 });
 

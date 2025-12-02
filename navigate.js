@@ -179,18 +179,26 @@ function MainTabs() {
           return <Ionicons name={iconName} size={size} color={color} />;
         },
         tabBarActiveTintColor: colors.primary,
-        tabBarInactiveTintColor: colors.tertiary,
+        tabBarInactiveTintColor: colors.textSecondary,
         tabBarStyle: {
-          backgroundColor: colors.white,
+          backgroundColor: colors.surface,
           borderTopWidth: 1,
-          borderTopColor: colors.accent + '20',
-          height: 60,
-          paddingBottom: 8,
-          paddingTop: 8,
+          borderTopColor: colors.border,
+          height:60,
+
+          paddingBottom: 10,
+          paddingTop: 5,
+          shadowColor: colors.shadow,
+          shadowOffset: {
+            width: 0,
+            height: -2,
+          },
+          shadowOpacity: 0.1,
+          shadowRadius: 8,
+          elevation: 8,
         },
         tabBarLabelStyle: {
-          fontFamily: 'mt-light',
-          fontSize: 12,
+          display: 'none',
         },
       })}
     >

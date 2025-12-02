@@ -92,7 +92,7 @@ export default function ShoppingListScreen({ navigation }) {
               onPress={() => removeItem(item.id)}
               style={styles.removeButton}
             >
-              <Ionicons name="trash-outline" size={20} color={colors.tertiary} />
+              <Ionicons name="trash-outline" size={20} color={colors.textSecondary} />
             </TouchableOpacity>
           </Card>
         )}
@@ -115,40 +115,51 @@ const styles = StyleSheet.create({
     backgroundColor: colors.background,
   },
   addContainer: {
-    padding: 16,
+    padding: 18,
     borderBottomWidth: 1,
-    borderBottomColor: colors.accent + '20',
+    borderBottomColor: colors.border,
+    backgroundColor: colors.surface,
   },
   inputContainer: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
+    gap: 10,
   },
   input: {
     flex: 1,
     borderWidth: 2,
-    borderColor: colors.accent + '40',
-    borderRadius: 12,
-    paddingHorizontal: 16,
-    paddingVertical: 12,
+    borderColor: colors.border,
+    borderRadius: 14,
+    paddingHorizontal: 18,
+    paddingVertical: 14,
     fontSize: 16,
     fontFamily: 'mt-light',
-    color: colors.primary,
-    backgroundColor: colors.white,
+    color: colors.text,
+    backgroundColor: colors.surface,
+    shadowColor: colors.shadow,
+    shadowOffset: {
+      width: 0,
+      height: 1,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 2,
+    elevation: 1,
   },
   addButton: {
-    padding: 4,
+    padding: 6,
+    borderRadius: 20,
+    backgroundColor: colors.background,
   },
   progressText: {
-    fontSize: 14,
+    fontSize: 15,
     fontFamily: 'mt-light',
-    color: colors.tertiary,
-    marginTop: 12,
+    color: colors.textSecondary,
+    marginTop: 14,
     textAlign: 'center',
   },
   list: {
-    padding: 16,
-    paddingBottom: 20,
+    padding: 18,
+    paddingBottom: 24,
   },
   itemCard: {
     flexDirection: 'row',
@@ -159,38 +170,40 @@ const styles = StyleSheet.create({
     flex: 1,
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
+    gap: 14,
   },
   itemText: {
     fontSize: 18,
     fontFamily: 'mt-light',
-    color: colors.primary,
+    color: colors.text,
     flex: 1,
+    lineHeight: 26,
   },
   itemTextChecked: {
     textDecorationLine: 'line-through',
-    color: colors.tertiary,
-    opacity: 0.6,
+    color: colors.textSecondary,
+    opacity: 0.7,
   },
   removeButton: {
-    padding: 8,
+    padding: 10,
+    borderRadius: 12,
   },
   emptyContainer: {
     alignItems: 'center',
     justifyContent: 'center',
-    paddingVertical: 60,
+    paddingVertical: 80,
   },
   emptyText: {
-    fontSize: 18,
+    fontSize: 20,
     fontFamily: 'mt-bold',
-    color: colors.primary,
-    marginTop: 16,
+    color: colors.text,
+    marginTop: 20,
   },
   emptySubtext: {
-    fontSize: 14,
+    fontSize: 15,
     fontFamily: 'mt-light',
-    color: colors.tertiary,
-    marginTop: 8,
+    color: colors.textSecondary,
+    marginTop: 10,
   },
 });
 

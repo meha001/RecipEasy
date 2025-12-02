@@ -44,12 +44,20 @@ export default function Button({
 
 const styles = StyleSheet.create({
   button: {
-    paddingVertical: 14,
-    paddingHorizontal: 24,
-    borderRadius: 12,
+    paddingVertical: 16,
+    paddingHorizontal: 28,
+    borderRadius: 14,
     alignItems: 'center',
     justifyContent: 'center',
-    minHeight: 48,
+    minHeight: 52,
+    shadowColor: colors.shadow,
+    shadowOffset: {
+      width: 0,
+      height: 3,
+    },
+    shadowOpacity: 0.2,
+    shadowRadius: 6,
+    elevation: 4,
   },
   primary: {
     backgroundColor: colors.primary,
@@ -61,13 +69,16 @@ const styles = StyleSheet.create({
     backgroundColor: 'transparent',
     borderWidth: 2,
     borderColor: colors.primary,
+    shadowOpacity: 0,
+    elevation: 0,
   },
   disabled: {
-    opacity: 0.5,
+    opacity: 0.6,
   },
   text: {
-    fontSize: 16,
+    fontSize: 17,
     fontFamily: 'mt-bold',
+    letterSpacing: 0.5,
   },
   textPrimary: {
     color: colors.white,

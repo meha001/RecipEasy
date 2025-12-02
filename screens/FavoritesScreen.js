@@ -51,24 +51,24 @@ const styles = StyleSheet.create({
     backgroundColor: colors.background,
   },
   list: {
-    paddingBottom: 20,
+    paddingBottom: 24,
   },
   emptyContainer: {
     alignItems: 'center',
     justifyContent: 'center',
-    paddingVertical: 60,
+    paddingVertical: 80,
   },
   emptyText: {
-    fontSize: 18,
+    fontSize: 20,
     fontFamily: 'mt-bold',
-    color: colors.primary,
-    marginTop: 16,
+    color: colors.text,
+    marginTop: 20,
   },
   emptySubtext: {
-    fontSize: 14,
+    fontSize: 15,
     fontFamily: 'mt-light',
-    color: colors.tertiary,
-    marginTop: 8,
+    color: colors.textSecondary,
+    marginTop: 10,
   },
 });
 

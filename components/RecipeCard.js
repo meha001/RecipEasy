@@ -17,16 +17,16 @@ export default function RecipeCard({
         <Text style={styles.title} numberOfLines={2}>{recipe.title}</Text>
         <View style={styles.meta}>
           <View style={styles.metaItem}>
-            <Ionicons name="time-outline" size={16} color={colors.tertiary} />
+            <Ionicons name="time-outline" size={16} color={colors.textSecondary} />
             <Text style={styles.metaText}>{recipe.time} мин</Text>
           </View>
           <View style={styles.metaItem}>
-            <Ionicons name="people-outline" size={16} color={colors.tertiary} />
+            <Ionicons name="people-outline" size={16} color={colors.textSecondary} />
             <Text style={styles.metaText}>{recipe.servings} порций</Text>
           </View>
           {recipe.difficulty && (
             <View style={styles.metaItem}>
-              <Ionicons name="star-outline" size={16} color={colors.tertiary} />
+              <Ionicons name="star-outline" size={16} color={colors.textSecondary} />
               <Text style={styles.metaText}>{recipe.difficulty}</Text>
             </View>
           )}
@@ -39,38 +39,45 @@ export default function RecipeCard({
 const styles = StyleSheet.create({
   recipeCard: {
     marginHorizontal: 16,
-    marginVertical: 8,
+    marginVertical: 10,
     padding: 0,
     overflow: 'hidden',
   },
   image: {
     width: '100%',
-    height: 180,
-    backgroundColor: colors.accent + '20',
+    height: 200,
+    backgroundColor: colors.accent + '30',
+    resizeMode: 'cover',
   },
   content: {
-    padding: 16,
+    padding: 18,
+    backgroundColor: colors.surface,
   },
   title: {
-    fontSize: 18,
+    fontSize: 20,
     fontFamily: 'mt-bold',
-    color: colors.primary,
-    marginBottom: 12,
+    color: colors.text,
+    marginBottom: 14,
+    lineHeight: 26,
   },
   meta: {
     flexDirection: 'row',
     flexWrap: 'wrap',
-    gap: 16,
+    gap: 20,
   },
   metaItem: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 4,
+    gap: 6,
+    backgroundColor: colors.background,
+    paddingHorizontal: 10,
+    paddingVertical: 6,
+    borderRadius: 12,
   },
   metaText: {
     fontSize: 14,
     fontFamily: 'mt-light',
-    color: colors.tertiary,
+    color: colors.textSecondary,
   },
 });
 

@@ -41,7 +41,7 @@ export default function SearchScreen({ navigation }) {
       <Header title="Поиск рецептов" />
       
       <View style={styles.searchContainer}>
-        <Ionicons name="search" size={20} color={colors.tertiary} style={styles.searchIcon} />
+        <Ionicons name="search" size={20} color={colors.textSecondary} style={styles.searchIcon} />
         <TextInput
           style={styles.searchInput}
           placeholder="Поиск рецептов..."
@@ -54,7 +54,7 @@ export default function SearchScreen({ navigation }) {
           <Ionicons
             name="close-circle"
             size={20}
-            color={colors.tertiary}
+            color={colors.textSecondary}
             style={styles.clearIcon}
             onPress={() => setSearchQuery('')}
           />
@@ -87,40 +87,48 @@ const styles = StyleSheet.create({
   searchContainer: {
     flexDirection: 'row',
     alignItems: 'center',
-    marginHorizontal: 16,
-    marginVertical: 12,
-    paddingHorizontal: 16,
-    backgroundColor: colors.white,
-    borderRadius: 12,
+    marginHorizontal: 18,
+    marginVertical: 16,
+    paddingHorizontal: 18,
+    backgroundColor: colors.surface,
+    borderRadius: 16,
     borderWidth: 2,
-    borderColor: colors.accent + '40',
+    borderColor: colors.border,
+    shadowColor: colors.shadow,
+    shadowOffset: {
+      width: 0,
+      height: 2,
+    },
+    shadowOpacity: 0.08,
+    shadowRadius: 4,
+    elevation: 2,
   },
   searchIcon: {
-    marginRight: 8,
+    marginRight: 10,
   },
   searchInput: {
     flex: 1,
     fontSize: 16,
     fontFamily: 'mt-light',
-    color: colors.primary,
-    paddingVertical: 12,
+    color: colors.text,
+    paddingVertical: 14,
   },
   clearIcon: {
-    marginLeft: 8,
+    marginLeft: 10,
   },
   list: {
-    paddingBottom: 20,
+    paddingBottom: 24,
   },
   emptyContainer: {
     alignItems: 'center',
     justifyContent: 'center',
-    paddingVertical: 60,
+    paddingVertical: 80,
   },
   emptyText: {
-    fontSize: 16,
+    fontSize: 17,
     fontFamily: 'mt-light',
-    color: colors.tertiary,
-    marginTop: 16,
+    color: colors.textSecondary,
+    marginTop: 20,
   },
 });
 

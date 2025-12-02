@@ -19,10 +19,10 @@ const styles = StyleSheet.create({
     backgroundColor: colors.background,
   },
   message: {
-    marginTop: 16,
-    fontSize: 16,
+    marginTop: 20,
+    fontSize: 17,
     fontFamily: 'mt-light',
-    color: colors.tertiary,
+    color: colors.textSecondary,
   },
 });
 

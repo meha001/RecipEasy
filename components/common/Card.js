@@ -18,20 +18,20 @@ export default function Card({ children, onPress, style }) {
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: colors.white,
-    borderRadius: 16,
-    padding: 16,
-    marginVertical: 8,
-    shadowColor: colors.primary,
+    backgroundColor: colors.surface,
+    borderRadius: 10,
+    padding: 20,
+    marginVertical: 10,
+    shadowColor: colors.shadow,
     shadowOffset: {
       width: 0,
-      height: 2,
+      height: 4,
     },
-    shadowOpacity: 0.1,
-    shadowRadius: 8,
-    elevation: 3,
-    borderWidth: 1,
-    borderColor: colors.accent + '20',
+    shadowOpacity: 0.12,
+    shadowRadius: 12,
+    elevation: 5,
+    borderWidth: 0.01,
+    borderColor: colors.border,
   },
 });
 

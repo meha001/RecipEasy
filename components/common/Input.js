@@ -34,29 +34,39 @@ export default function Input({
 
 const styles = StyleSheet.create({
   container: {
-    marginVertical: 8,
+    marginVertical: 10,
   },
   label: {
-    fontSize: 14,
+    fontSize: 15,
     fontFamily: 'mt-bold',
-    color: colors.primary,
-    marginBottom: 8,
+    color: colors.text,
+    marginBottom: 10,
+    letterSpacing: 0.3,
   },
   input: {
     borderWidth: 2,
-    borderColor: colors.accent + '40',
-    borderRadius: 12,
-    paddingHorizontal: 16,
-    paddingVertical: 12,
+    borderColor: colors.border,
+    borderRadius: 14,
+    paddingHorizontal: 18,
+    paddingVertical: 14,
     fontSize: 16,
     fontFamily: 'mt-light',
-    color: colors.primary,
-    backgroundColor: colors.white,
-    minHeight: 48,
+    color: colors.text,
+    backgroundColor: colors.surface,
+    minHeight: 52,
+    shadowColor: colors.shadow,
+    shadowOffset: {
+      width: 0,
+      height: 1,
+    },
+    shadowOpacity: 0.05,
+    shadowRadius: 2,
+    elevation: 1,
   },
   inputMultiline: {
-    minHeight: 100,
+    minHeight: 110,
     textAlignVertical: 'top',
+    paddingTop: 14,
   },
 });
 
