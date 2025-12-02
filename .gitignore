@@ -1,0 +1,231 @@
+# Детальный .gitignore для React Native (Expo) проекта
+
+## Node.js ##
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Директории зависимостей
+/node_modules/
+/node_modules
+npm-debug.*
+*.tgz
+
+# Yarn
+yarn.lock
+yarn-error.log
+.pnp/
+.pnp.js
+
+# Пакетные менеджеры
+package-lock.json
+shrinkwrap.yaml
+
+## Expo ##
+# Expo метаданные
+.expo/
+.expo-shared/
+.expo/**
+
+# Кеш Expo
+.expo/cache/
+.cache/
+
+# Сборки и билды
+dist/
+web-build/
+.build/
+__generated__/
+
+## React Native ##
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+*.apk
+*.ap_
+*.dex
+*.class
+
+# iOS
+ios/build/
+ios/Pods/
+ios/*.xcworkspace/
+xcuserdata/
+ios/**/*.mode1v3
+ios/**/*.mode2v3
+ios/**/*.moved-aside
+ios/**/*.pbxuser
+ios/**/*.perspectivev3
+ios/**/*.pyc
+ios/**/*.sync/
+ios/Podfile.lock
+*.ipa
+*.mobileprovision
+*.dSYM.zip
+
+# BUCK
+buck-out/
+\.buckd/
+*.keystore
+!debug.keystore
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+## IDE ##
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Linux
+*~
+
+## React Native специфичное ##
+# React Native локальные файлы
+*.local.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Кеш Metro
+metro.config.local.js
+metro.config.local.ts
+metro.cache/
+
+# Нативные сборки
+app/build/
+release/
+build/
+tmp/
+out/
+
+## Тестирование ##
+# Jest
+coverage/
+.nyc_output/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+
+## Другое ##
+# Системные файлы
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Директория для временных файлов
+/temp/
+/tmp/
+
+# Файлы окружения (кроме примера)
+.env
+!.env.example
+
+# Файлы пользовательских настроек
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Безопасность
+*.pem
+*.key
+*.crt
+
+# Файлы разработчика
+*.swp
+*.swo
+*~
+.project
+*.project
+
+# Файлы резервных копий
+*.bak
+*.backup
+
+# Файлы конфигурации IDE
+.idea/modules.xml
+.idea/workspace.xml
+
+## Патчи ##
+# Исключаем папку patches, но оставляем возможность добавить README
+/patches/*
+!/patches/README.md
+
+## Ресурсы ##
+# Локально сгенерированные ресурсы
+assets/fonts/*.ttf
+!assets/fonts/README.md
+assets/images/cache/
+
+# Кешированные изображения
+*.webp
+*.heic
+
+# Ваш проект ##
+# Исключаем локальные конфигурации
+app.config.local.js
+app.config.local.json
+app.config.local.ts
+
+# Исключаем пользовательские настройки
+eas.json.local
+
+# Файлы сессий
+*.session
+*.session.*
+
+# Файлы блокировок
+*.lock
+.sentryclirc
+
+## Expo специфичные директории ##
+# Expo Go
+.expo/settings.json
+.expo/README.md
+
+# Временные файлы Expo
+.expo/tmp/
+.expo/logs/
+
+# Файлы веб-пакета
+web-report/
